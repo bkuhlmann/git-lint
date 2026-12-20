@@ -704,34 +704,13 @@ Automatically ignores _amend!_, _fixup!_, and _squash!_ directives.
 Ensures each commit subject uses consistent prefixes that explain _what_ is being committed. The
 `includes` are _case sensitive_ and default to the following prefixes:
 
-* *Added* - Identifies what was added. The commit should be as small as possible and consist of
-  implementation and spec. Otherwise, it might be a change to an existing file which adds new
-  behavior.
-* *Updated* - Identifies what was updated. The commit should be as small as possible and _not add
-  or fix_ existing behavior. This can sometimes be a grey area but is typically reserved for updates
-  to documentation, code comments, dependencies, etc.
-* *Fixed* - Identifies what was fixed. The commit should be as small as possible and consist of
-  changes to implementation and spec only. In some cases this might be a single line change. The
-  important point is the change is applied to existing code which corrects behavior that wasn't
-  properly implemented earlier.
-* *Removed* - Identifies what was removed. The commit should be as small as possible and consist
-  only of removed lines/files from the existing implementation. This might also mean breaking
-  changes requiring the publishing of a _major_ version release in the future.
-* *Refactored* - Identifies what was refactored.
-  link:https://thoughtbot.com/blog/lets-not-misuse-refactoring[_Refactoring is for changing code
-  structure without changing observable behavior_]. The commit should be as small as possible and
-  not mix multiple kinds of changes at once. Refactored code should never break existing
-  implementation behavior or corresponding specs because, if that happens, then one of the other
-  four prefixes is what you want to use instead.
+* *Added* - Identifies what was added. The commit should be as small as possible and consist of implementation and spec. This can also be a change to existing code which adds new behavior.
+* *Updated* - Identifies what was updated. The commit should be as small as possible by altering existing functionality without breaking behavior. In short, an enhancement but _not a fix_. Other examples are updates to documentation, code comments, dependencies, an so forth.
+* *Fixed* - Identifies what was fixed. The commit should be as small as possible and consist of changes to implementation and spec only. In some cases, this might be a single line change. What's important is that the change is applied to existing code which corrects behavior that wasn't properly implemented earlier.
+* *Removed* - Identifies what was removed. The commit should be as small as possible and consist only of removed lines/files from the existing implementation. This might mean breaking changes which require the publishing of a _major_ version release.
+* *Refactored* - Identifies what was refactored. The commit should be as small as possible and not mix multiple kinds of changes at once. Refactored code should never break existing implementation behavior or corresponding specs because, if that happens, then one of the other four prefixes is what you want to use instead.
 
-In practice, it is quite rare to need a prefix other than what has been detailed above to explain
-_what_ is being committed. These prefixes are not only short and easy to remember but also have the
-added benefit of categorizing the commits for building release notes, change logs, etc. This becomes
-handy when coupled with another tool,
-link:https://alchemists.io/projects/milestoner[Milestoner], for producing consistent project
-milestones and Git tag histories. For a deeper dive on subject prefixes and good commit messages in
-general, please read about link:https://alchemists.io/articles/git_commit_anatomy[commit anatomy
-] to learn more. 🎉
+In practice, it is rare to need a prefix other than what has been detailed above to explain _what_ is being committed. These prefixes are not only short and easy to remember but also have the added benefit of categorizing the commits for building release notes. This becomes handy when coupled with link:https://alchemists.io/projects/milestoner[Milestoner] for producing consistent project milestones (Git tags). For a deeper dive on subject prefixes and good commit messages in general, please read about link:https://alchemists.io/articles/git_commit_anatomy[commit anatomy] to learn more. 🎉
 
 Each prefix is delimited by a space which is the default setting but can be customized if desired.
 Whatever you choose for a delimiter will not affect Git's special bang prefixes as described in the
