@@ -19,7 +19,7 @@ module Git
         def issue
           return {} if valid?
 
-          {hint: %(Use minimum of #{"#{minimum} line".pluralize "s", minimum} (non-empty).)}
+          {hint: %(Use minimum of #{"#{minimum} line".pluralize minimum} (non-empty).)}
         end
       end
     end

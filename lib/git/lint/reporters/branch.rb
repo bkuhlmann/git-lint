@@ -56,7 +56,7 @@ module Git
 
         def commit_total
           commits = total.items
-          %(#{commits} #{"commit".pluralize "s", commits} inspected)
+          %(#{commits} #{"commit".pluralize commits} inspected)
         end
 
         def issue_totals
@@ -70,19 +70,19 @@ module Git
         def issue_total
           style = total.errors? ? :red : :yellow
           issues = total.issues
-          color["#{issues} issue".pluralize("s", issues), style]
+          color["#{issues} issue".pluralize(issues), style]
         end
 
         def warning_total
           style = total.warnings? ? :yellow : :green
           warnings = total.warnings
-          color["#{warnings} warning".pluralize("s", warnings), style]
+          color["#{warnings} warning".pluralize(warnings), style]
         end
 
         def error_total
           style = total.errors? ? :red : :green
           errors = total.errors
-          color["#{errors} error".pluralize("s", errors), style]
+          color["#{errors} error".pluralize(errors), style]
         end
 
         def individual = delegates.fetch __method__
