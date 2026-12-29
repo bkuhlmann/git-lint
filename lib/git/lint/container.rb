@@ -68,8 +68,8 @@ module Git
 
       register :registry, as: :fresh do
         Etcher::Registry.new(contract: Configuration::Contract, model: Configuration::Model)
-                        .add_loader(:yaml, self[:defaults_path])
-                        .add_loader(:yaml, self[:xdg_config].active)
+                        .add_loader(:yaml, with: self[:defaults_path])
+                        .add_loader(:yaml, with: self[:xdg_config].active)
       end
 
       register(:settings) { Etcher.call(self[:registry]).dup }
