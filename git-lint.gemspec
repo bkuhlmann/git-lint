@@ -31,7 +31,7 @@ Gem::Specification.new do |spec|
   spec.add_dependency "dry-schema", "~> 1.17"
   spec.add_dependency "etcher", "~> 4.3"
   spec.add_dependency "gitt", "~> 5.4"
-  spec.add_dependency "infusible", "~> 5.0"
+  spec.add_dependency "infusible", "~> 6.0"
   spec.add_dependency "refinements", "~> 15.0"
   spec.add_dependency "runcom", "~> 13.0"
   spec.add_dependency "sod", "~> 2.0"
