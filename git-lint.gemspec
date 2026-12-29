@@ -33,7 +33,7 @@ Gem::Specification.new do |spec|
   spec.add_dependency "gitt", "~> 5.4"
   spec.add_dependency "infusible", "~> 6.0"
   spec.add_dependency "refinements", "~> 15.0"
-  spec.add_dependency "runcom", "~> 13.0"
+  spec.add_dependency "runcom", "~> 14.0"
   spec.add_dependency "sod", "~> 2.0"
   spec.add_dependency "spek", "~> 5.0"
   spec.add_dependency "tone", "~> 3.0"
