@@ -13,7 +13,7 @@ RSpec.shared_context "with application dependencies" do
 
   before do
     settings.with! Etcher.call(
-      Git::Lint::Container[:registry].remove_loader(1),
+      Git::Lint::Container[:registry].remove_loader(:xdg),
       commits_body_presence_enabled: false,
       commits_signature_includes: %w[Good Invalid]
     )
