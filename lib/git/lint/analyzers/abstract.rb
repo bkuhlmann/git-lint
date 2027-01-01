@@ -34,7 +34,7 @@ module Git
                   .tap { |level| fail Errors::Severity, level unless LEVELS.include? level }
         end
 
-        def valid? = fail NoMethodError, "The `##{__method__}` method must be implemented."
+        def valid? = fail AbstractMethodError, "The `##{__method__}` method must be implemented."
 
         def invalid? = !valid?
 
@@ -42,7 +42,7 @@ module Git
 
         def error? = invalid? && severity == "error"
 
-        def issue = fail NoMethodError, "The `##{__method__}` method must be implemented."
+        def issue = fail AbstractMethodError, "The `##{__method__}` method must be implemented."
 
         protected
 
